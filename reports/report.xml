@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" buildversion="v3.93.0" environment="Production (Regression)" device="RRCWC060B0T" tests="6" failures="0" time="348">
+    <testcase id="job-search-by-train-flow" name="job-search-by-train-flow" classname="job-search-by-train-flow" time="46" status="SUCCESS"/>
+    <testcase id="simple-job-search" name="simple-job-search" classname="simple-job-search" time="51" status="SUCCESS"/>
+    <testcase id="empty-job-search" name="empty-job-search" classname="empty-job-search" time="26" status="SUCCESS"/>
+    <testcase id="simple-company-search" name="simple-company-search" classname="simple-company-search" time="91" status="SUCCESS"/>
+    <testcase id="job-search-impression" name="job-search-impression" classname="job-search-impression" time="68" status="SUCCESS"/>
+    <testcase id="company-job-search" name="company-job-search" classname="company-job-search" time="66" status="SUCCESS"/>
+  </testsuite>
+</testsuites>
